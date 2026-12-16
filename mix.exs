@@ -26,7 +26,7 @@ defmodule UofSdk.MixProject do
       {:uof_schemas, "~> 0.3.0"},
       {:broadway, "~> 1.3"},
       {:nimble_options, "~> 1.1"},
-      {:off_broadway_pulsar, "~> 2.0"},
+      {:off_broadway_pulsar, "~> 3.0"},
       # dev / test
       {:styler, "~> 1.2", only: [:dev, :test], runtime: false},
       # Integration tests publish to RabbitMQ, upstream of the source connector.
